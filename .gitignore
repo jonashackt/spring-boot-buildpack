@@ -27,3 +27,6 @@ target
 
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
+
+# gh-aw audit/logs output, created relative to the current directory by `gh aw audit` / `gh aw logs`
+**/.github/aw/logs/
